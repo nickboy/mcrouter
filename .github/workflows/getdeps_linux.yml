@@ -10,10 +10,7 @@ name: linux
 on:
   push:
     branches:
-    - main
-  pull_request:
-    branches:
-    - main
+    - test/getdeps-systemd-deb
 
 permissions:
   contents: read  #  to fetch code (actions/checkout)
@@ -21,8 +18,8 @@ permissions:
 
 jobs:
   build:
-    runs-on: 16-core-ubuntu
-    timeout-minutes: 60
+    runs-on: ubuntu-26.04
+    timeout-minutes: 360
     env:
       SCCACHE_GHA_ENABLED: "on"
     steps:
