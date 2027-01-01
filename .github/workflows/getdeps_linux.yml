@@ -10,7 +10,7 @@ name: linux
 on:
   push:
     branches:
-    - test/getdeps-systemd-deb
+    - test/getdeps-systemd-plus-533
 
 permissions:
   contents: read  #  to fetch code (actions/checkout)
